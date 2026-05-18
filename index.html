@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TasteCraft Inventory Forecasting</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                blue: "#0B63CE",
+                blueDark: "#064EA8",
+                blueSoft: "#EAF3FF",
+                green: "#16A34A",
+                greenSoft: "#EAF8EF",
+                bg: "#F7FAFC",
+                border: "#E5EAF0",
+                text: "#0F172A",
+                muted: "#475569",
+              },
+            },
+            boxShadow: {
+              card: "0 8px 20px rgba(15, 23, 42, 0.04)",
+              active: "0 8px 18px rgba(11, 99, 206, 0.25)",
+            },
+            borderRadius: {
+              xl2: "18px",
+            },
+            fontFamily: {
+              sans: ['"Inter"', '"Noto Sans Thai"', '"Prompt"', "Arial", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        background: #f7fafc;
+        color: #0f172a;
+      }
+
+      .chart-canvas {
+        position: relative;
+        height: 280px;
+      }
+
+      .risk-cell {
+        min-height: 72px;
+      }
+    </style>
+  </head>
+  <body class="font-sans">
+    <div id="app"></div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
